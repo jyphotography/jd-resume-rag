@@ -1,0 +1,75 @@
+{
+  "rows": [
+    {
+      "jd": "forward-deployed-engineer",
+      "variant": "select",
+      "ats_coverage": 0.6,
+      "grounding": 5,
+      "relevance": 5,
+      "ats": 5,
+      "clarity": 4,
+      "judge_comment": "Strongly aligned with the job description; clear bullets with quantifiable impacts."
+    },
+    {
+      "jd": "forward-deployed-engineer",
+      "variant": "rewrite",
+      "ats_coverage": 0.667,
+      "grounding": 5,
+      "relevance": 5,
+      "ats": 4,
+      "clarity": 5,
+      "judge_comment": "The resume clearly aligns with the job description, providing specific examples and maintaining good structure."
+    },
+    {
+      "jd": "mlops-engineer",
+      "variant": "select",
+      "ats_coverage": 0.6,
+      "grounding": 5,
+      "relevance": 5,
+      "ats": 5,
+      "clarity": 5,
+      "judge_comment": "The resume is strong, well-aligned with job requirements, and showcases relevant experience effectively."
+    },
+    {
+      "jd": "mlops-engineer",
+      "variant": "rewrite",
+      "ats_coverage": 0.812,
+      "grounding": 5,
+      "relevance": 5,
+      "ats": 5,
+      "clarity": 5,
+      "judge_comment": "Resume effectively aligns with the job description, showcasing strong grounding and clear relevance."
+    },
+    {
+      "jd": "senior-data-engineer",
+      "variant": "select",
+      "ats_coverage": 0.786,
+      "grounding": 5,
+      "relevance": 5,
+      "ats": 5,
+      "clarity": 5,
+      "judge_comment": "The resume strongly aligns with the job description, clearly showcasing relevant experience and skills with no fabricated claims."
+    },
+    {
+      "jd": "senior-data-engineer",
+      "variant": "rewrite",
+      "ats_coverage": 0.933,
+      "grounding": 5,
+      "relevance": 5,
+      "ats": 5,
+      "clarity": 5,
+      "judge_comment": "The resume is well-grounded, highly relevant, optimized for ATS, and clearly presented."
+    }
+  ],
+  "summary": {
+    "select": {
+      "avg_judge": 4.92,
+      "avg_ats_coverage": 0.662
+    },
+    "rewrite": {
+      "avg_judge": 4.92,
+      "avg_ats_coverage": 0.804
+    }
+  },
+  "best": "select"
+}

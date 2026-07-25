@@ -1,0 +1,34 @@
+{
+  "k": 5,
+  "results": [
+    {
+      "strategy": "keyword",
+      "hit_rate": 0.868,
+      "mrr": 0.699,
+      "queries": 219,
+      "avg_latency_ms": 1.2
+    },
+    {
+      "strategy": "dense",
+      "hit_rate": 0.685,
+      "mrr": 0.496,
+      "queries": 219,
+      "avg_latency_ms": 3.2
+    },
+    {
+      "strategy": "hybrid",
+      "hit_rate": 0.877,
+      "mrr": 0.666,
+      "queries": 219,
+      "avg_latency_ms": 3.7
+    },
+    {
+      "strategy": "hybrid_rerank",
+      "hit_rate": 0.913,
+      "mrr": 0.777,
+      "queries": 219,
+      "avg_latency_ms": 494.0
+    }
+  ],
+  "best": "hybrid_rerank"
+}

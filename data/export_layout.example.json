@@ -1,0 +1,21 @@
+{
+  "experience_files": [
+    "master-experience/company-a.md",
+    "master-experience/company-b.md",
+    "master-experience/company-c.md"
+  ],
+  "stories": {
+    "file": "master-experience/client-facing-stories.md",
+    "company": "Acme Data Labs",
+    "role": "Senior Data Engineer",
+    "dates": "Jan 2023 – Present"
+  },
+  "deep_dive": {
+    "file": "notion-source-notes/ml-pipeline-deep-dive.md",
+    "company": "Acme Data Labs",
+    "role": "Senior Data Engineer",
+    "dates": "Jan 2023 – Present"
+  },
+  "skills_file": "skills-master.md",
+  "narrative_file": "resumes/fde/narrative-intro-and-stories.md"
+}

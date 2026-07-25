@@ -1,0 +1,23 @@
+{
+  "name": "Alex Example",
+  "contact": "alex@example.com | LinkedIn: linkedin.com/in/alex-example",
+  "companies": [
+    {
+      "key": "Acme",
+      "label": "Acme Data Labs — Senior Data Engineer — Jan 2023 – Present"
+    },
+    {
+      "key": "Northwind",
+      "label": "Northwind Retail — Data Engineer — Jun 2020 – Dec 2022"
+    },
+    {
+      "key": "Contoso",
+      "label": "Contoso Logistics — Analytics Engineer — Jan 2017 – May 2020"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect – Associate",
+    "Example Analytics Certification"
+  ],
+  "education_note": "*(Education: copy from your standard resume — not stored in the knowledge base)*"
+}

@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.runtime/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+qdrant_storage/
+output/
+# Local personal data (may contain PII) — copy from the *.example.* templates
+data/knowledge_base.jsonl
+data/candidate.json
+data/export_layout.json

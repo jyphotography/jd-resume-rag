@@ -190,25 +190,6 @@ Dashboard → Monitoring tab: 6 charts (runs per day, match-score distribution,
 avg latency per stage, tokens per run, user feedback 👍/👎, ATS coverage per
 run) plus totals. Feedback is collected per run in the UI.
 
-## Zoomcamp rubric map
-
-
-| Criterion               | Where                                                               |
-| ----------------------- | ------------------------------------------------------------------- |
-| Problem description     | this README                                                         |
-| Retrieval flow          | knowledge base (Qdrant) + LLM pipeline (`app/pipeline.py`)          |
-| Retrieval evaluation    | `evals/retrieval_eval.py` — 4 strategies, best selected             |
-| LLM evaluation          | `evals/llm_eval.py` — 2 prompts, judge-scored, best selected        |
-| Interface               | web app (`app/dashboard.py` + `app/static/`)                        |
-| Ingestion pipeline      | `ingest/export_source.py` + `ingest/pipeline.py` (automated Python) |
-| Monitoring              | feedback + 6-chart dashboard                                        |
-| Containerization        | `docker-compose.yml` (app + Qdrant)                                 |
-| Reproducibility         | example dataset + `uv.lock`, this README                            |
-| Hybrid search (bonus)   | dense + BM25 with RRF fusion                                        |
-| Re-ranking (bonus)      | cross-encoder re-rank strategy                                      |
-| Query rewriting (bonus) | JD → multi-query rewrite step                                       |
-
-
 
 
 ## Project layout
